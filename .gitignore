@@ -1,0 +1,10 @@
+.python/
+.venv/
+__pycache__/
+soil-output*/
+nlsc-townships.zip
+*.shp
+*.shx
+*.dbf
+*.prj
+*.cpg
